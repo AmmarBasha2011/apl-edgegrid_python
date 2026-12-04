@@ -1,0 +1,20 @@
+{
+  "name": "edgegrid_python",
+  "package": "edgegrid-python",
+  "version": "1.0.0",
+  "title": "مكتبة edgegrid_python — مكتبة akamai للغة APL للغة APL",
+  "description": "مكتبة akamai للغة APL. كلمات عربية للغة APL تلف حزمة akamai.",
+  "entry": "edgegrid_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "edgegrid-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "edgegrid_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-edgegrid_python"
+}
